@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html> 
+<head> 
+<title>DOM Manipulation</title>
+<link rel="stylesheet" href="style.css"> 
+</head>
+<body> 
+<div class="container"> 
+<h2 id="heading">Welcome to JavaScript</h2>
+<p id="message"> 
+Click the button to change content and style. 
+</p> 
+<button onclick="changeContent()"> 
+Change Content 
+</button> 
+</div> 
+<script src="script.js"></script> 
+</body>
+</html> 
+CSS Code (style.css) 
+body{
+font-family:
+text-align:
+margin-top:
+} 
+.
+{
+Arial, sans-serif; 
+center; 
+100px; 
+container 
+500px; 
+auto; 
+width:
+margin:
+}
+button{ 
+padding:
+cursor:
+} 
+10px 20px; 
+pointer; 
+JavaScript Code (script.js) 
+function changeContent(){
+document.getElementById("heading").innerHTML = 
+"DOM Manipulation Successful";
+document.getElementById("message").innerHTML = 
+"The content and style have been changed dynamically."; 
+document.getElementById("heading").style.color = "blue"; 
+document.getElementById("message").style.color = "green"; 
+document.body.style.backgroundColor = "lightyellow"; 
+}
+3
